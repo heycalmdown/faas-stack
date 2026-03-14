@@ -1,0 +1,27 @@
+{
+  "name": "faas-stack",
+  "version": "1.0.1",
+  "description": "",
+  "main": "lib/faas-stack.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heycalmdown/faas-stack.git"
+  },
+  "scripts": {
+    "prepublishOnly": "tsc",
+    "postpublish": "rm -rf lib",
+    "build": "tsc"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-cdk/aws-lambda-go-alpha": "^2.215.0-alpha.0",
+    "aws-cdk-lib": "^2.207.0",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.20",
+    "@types/node": "^24.1.0",
+    "typescript": "^5.8.3"
+  }
+}
